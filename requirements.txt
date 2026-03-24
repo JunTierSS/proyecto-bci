@@ -1,0 +1,13 @@
+pandas
+scikit-learn
+numpy
+#matplotlib
+matplotlib-inline
+ydata-profiling
+setuptools
+pyarrow
+optuna
+xgboost
+lightgbm
+plotly
+nbformat
